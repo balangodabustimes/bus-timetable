@@ -170,11 +170,11 @@ function searchBuses() {
         heading.textContent = "Departure: " + bus.time;
         result.appendChild(heading);
 
-        if (bus.route) {
-            const routeText = document.createElement("p");
-            routeText.textContent = "Route: " + bus.route;
-            result.appendChild(routeText);
-        }
+        if (bus.note && from === "Balangoda") {
+    const noteText = document.createElement("p");
+    noteText.textContent = bus.note;
+    result.appendChild(noteText);
+}
 
         if (bus.note) {
             const noteText = document.createElement("p");

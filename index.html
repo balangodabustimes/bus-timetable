@@ -14,20 +14,30 @@
         <p>අපේ තොරතුරු - ඔබේ පහසුව.</p>
     </header>
 
-    <main>
-        <section class="search-box">
-            <h2>මෙතනිත් තොරතුරු ඇතුළත් කරන්න</h2>
+   
+<main>
+    <section class="search-box">
+        <h2>මෙතනිත් තොරතුරු ඇතුළත් කරන්න</h2>
 
-            <label for="from">ගමනාරම්භ කරන ස්ථානය</label>
-            <input type="text" id="from"
-                   placeholder="Enter starting city">
+        <label for="from">ගමනාරම්භ කරන ස්ථානය</label>
+        <input type="text" id="from" list="cities"
+               placeholder="Enter starting city"
+               autocomplete="off">
 
-            <label for="to">ගමන අවසන් කරන ස්ථානය</label>
-            <input type="text" id="to"
-                   placeholder="Enter destination">
+        <label for="to">ගමන අවසන් කරන ස්ථානය</label>
+        <input type="text" id="to" list="cities"
+               placeholder="Enter destination"
+               autocomplete="off">
 
-            <button onclick="searchBuses()">Search Buses</button>
-        </section>
+        <datalist id="cities">
+            <option value="Balangoda">
+            <option value="Colombo">
+            <option value="Ratnapura">
+        </datalist>
+
+        <button onclick="searchBuses()">Search Buses</button>
+    </section>
+</main>
 
         <section id="results">
         </section>

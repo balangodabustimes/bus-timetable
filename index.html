@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="si">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,37 +14,34 @@
         <p>අපේ තොරතුරු - ඔබේ පහසුව.</p>
     </header>
 
-   
-<main>
-    <section class="search-box">
-        <h2>මෙතනිත් තොරතුරු ඇතුළත් කරන්න</h2>
+    <main>
+        <section class="search-box">
+            <h2>මෙතනින් තොරතුරු ඇතුළත් කරන්න</h2>
 
-        <label for="from">ගමනාරම්භ කරන ස්ථානය</label>
-        <input type="text" id="from" list="cities"
-               placeholder="Enter starting city"
-               autocomplete="off">
+            <label for="from">ගමනාරම්භ කරන ස්ථානය</label>
+            <input type="text" id="from" list="cities"
+                   placeholder="Enter starting city"
+                   autocomplete="off">
 
-        <label for="to">ගමන අවසන් කරන ස්ථානය</label>
-        <input type="text" id="to" list="cities"
-               placeholder="Enter destination"
-               autocomplete="off">
+            <label for="to">ගමන අවසන් කරන ස්ථානය</label>
+            <input type="text" id="to" list="cities"
+                   placeholder="Enter destination"
+                   autocomplete="off">
 
-        <datalist id="cities">
-            <option value="Balangoda">
-            <option value="Colombo">
-            <option value="Ratnapura">
-        </datalist>
+            <datalist id="cities">
+                <option value="Balangoda">
+                <option value="Colombo">
+                <option value="Ratnapura">
+            </datalist>
 
-        <button onclick="searchBuses()">Search Buses</button>
-    </section>
-</main>
-
-        <section id="results">
+            <button onclick="searchBuses()">Search Buses</button>
         </section>
+
+        <section id="results"></section>
     </main>
 
     <footer>
-        <p>© 2026 Balangoda Bus Timetable- Powered By Balangoda Buses</p>
+        <p>© 2026 Balangoda Bus Timetable - Powered By Balangoda Buses</p>
     </footer>
 
     <script src="js/script.js"></script>

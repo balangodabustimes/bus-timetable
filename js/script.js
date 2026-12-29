@@ -39,8 +39,7 @@ const busTimetables = [
 
     // BALANGODA - KANDY
     { destination: "Kandy", fromBalangoda: "06.50", fromDestination: "12.45" },
-    { destination: "Kandy", fromBalangoda: "14.30", fromDestination: "08.50",
-      note: "This service goes only up to Avissawella." },
+    { destination: "Kandy", fromBalangoda: "", fromDestination: "08.50" },
 
     // BALANGODA - MAWANELLA
     { destination: "Mawanella", fromBalangoda: "13.10",

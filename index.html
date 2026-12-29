@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Lanka Bus Timetable</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sri Lanka Bus Timetable</h1>
+        <p>Find your bus. Plan your journey.</p>
+    </header>
+
+    <main>
+        <section class="search-box">
+            <h2>Find Bus Timetables</h2>
+
+            <label for="from">Starting Destination</label>
+            <input type="text" id="from"
+                   placeholder="Enter starting city">
+
+            <label for="to">Ending Destination</label>
+            <input type="text" id="to"
+                   placeholder="Enter destination">
+
+            <button onclick="searchBuses()">Search Buses</button>
+        </section>
+
+        <section id="results">
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Sri Lanka Bus Timetable</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
